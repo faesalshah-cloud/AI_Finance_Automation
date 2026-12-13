@@ -1,0 +1,6 @@
+Vendor: Alpine Supplies
+Invoice: INV-100
+GSTIN: 01ABCDE1234F1Z5
+Taxable: 10000
+GST: 1800
+Total: 11800
