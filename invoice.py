@@ -6,7 +6,8 @@ def extract(text):
         m=re.search(r'^'+name+r':\s*([^\n]+)',text,re.M|re.I)
         fields[name]=m.group(1).strip() if m else ''
     try:
-        valid=abs(Decimal(fields['Taxable'])+Decimal(fields['GST'])-Decimal(fields['Total']))<=Decimal('.01')
+        amounts=[Decimal(fields[k]) for k in ('Taxable','GST','Total')]
+        valid=all(v.is_finite() and v>=0 for v in amounts) and abs(amounts[0]+amounts[1]-amounts[2])<=Decimal('.01')
     except Exception:
         valid=False
     fields['arithmetic_valid']=valid
