@@ -6,7 +6,7 @@ from invoice import extract,pdf_text
 from llm import summarize_synthetic_metrics
 st.set_page_config(page_title="AI Finance Intelligence", layout="wide", initial_sidebar_state="expanded")
 st.title("AI Finance Intelligence")
-st.sidebar.caption("Shah Finance Analytics | Portfolio demonstration")
+st.sidebar.caption("Shah Faisal | Finance & Analytics | Portfolio demonstration")
 st.sidebar.markdown("[Source code](https://github.com/faesalshah-cloud/AI_Finance_Automation)")
 st.sidebar.info("Synthetic data only. Not financial advice or a production client system.")
 st.caption('Synthetic data • INR • Human review required')
